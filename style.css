@@ -1,0 +1,388 @@
+body{
+    margin: 0;
+    background-color: white !important;
+}
+
+/* WINTER */
+.main{
+    background-color: aquamarine;
+    background-image: url("./assests/images/background-winter.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mt-2{  
+    
+    font-size: 20px !important;
+ }
+ 
+.card{
+    color: #FFFFFF !important;
+    box-shadow: rgba(0, 0, 0, 0.3) 1px 60px 38px,
+    rgba(0, 0, 0, 0.22) 0px 15px 12px !important;
+    text-align: center !important;
+    background-image: url("./assests/images/background-winter.gif") !important;
+    margin: 0 !important;
+}
+
+.card-text{
+    padding-top: 20px !important;
+    text-align: center !important;
+    color: #F1F5FF !important;
+}
+
+.fg-3{
+    padding-top: 20px !important;
+    color: #C8DFFF !important;
+    font-size: 20px !important;
+}
+
+/* SUMMER */
+.summer-main{
+     background-image: url(https://i.pinimg.com/originals/80/e4/2f/80e42fe5c2b50bf3c1b771eed3c6645e.gif);
+     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.summer-card{
+    width: 30rem !important;
+    height: 40rem !important;
+    text-align: center !important;
+    margin: 0 !important;
+    color: white !important;
+    box-shadow: rgba(0, 0, 0, 0.3) 1px 60px 38px,
+    rgba(0, 0, 0, 0.22) 0px 15px 12px !important;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC-lCvVir5uKhORH0wwW1zY5MW7HAM2lbuAMoZuO1KOqNeYIVM_ziN8MQ&s=10") !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: center !important;
+    border-radius: 10px !important;
+}
+.summer-card-img{
+    width: 100%;
+        border-radius: 20px !important;
+}
+
+.summer-heading{
+     color: #FFF4E6 !important;
+    text-shadow: 1px 2px 5px #4A1730 !important;
+font-size: 20px !important;}
+
+.summer-card-text{
+    color: #FFF8F0 !important;
+    text-shadow: 1px 1px 4px #4A1730 !important;
+    padding-top: 20px !important;
+    text-align: center !important;
+}
+
+.summer-small{
+     text-shadow: 1px 2px 5px #4A1730 !important;
+      color: #fc8f0b !important;
+    font-size: 20px !important;
+    padding-top: 20px !important;
+}
+
+
+/* AUTUMN */
+
+.autumn-main{
+    background-image: url(./assests/images/autumn.gif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.autumn-card{
+    width: 30rem !important;
+    height: 40rem !important;
+    text-align: center !important;
+    margin: 0 !important;
+    color: white !important;
+    box-shadow: rgba(223, 238, 17, 0.3) 1px 60px 38px,
+    rgba(189, 167, 41, 0.22) 0px 15px 12px !important;
+    background-image: url(./assests/images/autumn.gif) !important;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.autumn-img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.autumn-heading{
+color: #FFE0A3 !important;
+    text-shadow: 1px 2px 5px rgb(20, 20, 20);
+        font-size: 20px;
+}
+
+.autumn-text{
+     color: #FFF5E6 !important;
+    padding-top: 20px !important;
+    text-align: center !important;
+        text-shadow: 1px 1px 4px rgba(223, 226, 29, 0.8);
+}
+
+.autumn-small{
+      display: block;
+    padding-top: 20px !important;
+    color: #FFD69A !important;
+    font-size: 20px !important;
+    text-shadow: 1px 2px 5px rgba(221, 171, 6, 0.8);
+}
+
+/* SPRING */
+
+.spring-main{
+    background-image: url("https://i.pinimg.com/originals/8b/14/65/8b14654c730932b617852ada3ff46f50.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.spring-card{
+    width: 30rem !important;
+    height: 40rem !important;
+    text-align: center !important;
+    margin: 0 !important;
+    color: white !important;
+    box-shadow: rgba(0, 0, 0, 0.3) 1px 60px 38px,
+    rgba(0, 0, 0, 0.22) 0px 15px 12px !important;
+    background-image: url("https://i.pinimg.com/originals/8b/14/65/8b14654c730932b617852ada3ff46f50.gif") !important;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.spring-img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius:10px ;
+}
+
+.spring-heading{
+    color: #f7aecf !important;
+    text-shadow: 1px 2px 5px rgb(0, 0, 0);
+    font-size: 20px;
+}
+
+.spring-text{
+    color: #FFF5FA !important;
+    padding-top: 20px !important;
+    text-align: center !important;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.spring-small{
+    display: block;
+    padding-top: 20px !important;
+    color: #FFD6E8 !important;
+    font-size: 20px !important;
+    text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* rainy  */
+
+.rainy-main{
+    background-size: cover;
+    background-image: url(./assests/images/rainy-background.gif);
+   background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rainy-card{
+    border: 2px solid #A5C8D8;
+    border-radius: 20px;
+    overflow: hidden;
+  background-image: url(./assests/images/rainy-background.gif)!important;
+      background-size: cover;
+    background-position: center;
+    box-shadow: 0 0 20px #8AB6C8;
+}
+
+.rainy-body{
+    text-align: center;
+    padding: 20px;
+}
+
+.rainy-img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.rainy-heading{
+    color: #E4F4FF;
+    font-size: 25px;
+    text-shadow: 2px 2px 5px #29485A;
+}
+
+.rainy-text{
+    color: #F0F8FF;
+    font-size: 16px;
+    text-shadow: 1px 1px 4px #29485A;
+    margin-top: 15px;
+}
+
+.rainy-small{
+    color: #CDEBFA;
+    text-shadow: 1px 1px 4px #29485A;
+}
+
+/* FOGGY WEATHER */
+
+.foggy-main{
+    background-image: url("https://i.pinimg.com/originals/8e/2d/a2/8e2da2374590e01ff03575c680168b82.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foggy-card{
+    width: 30rem !important;
+    height: 40rem !important;
+    text-align: center !important;
+    margin: 0 !important;
+    color: white !important;
+    border: 2px solid #D1D8DE !important;
+    border-radius: 15px !important;
+    overflow: hidden;
+    box-shadow: rgba(6, 7, 7, 0.4) 1px 30px 38px,
+    rgba(12, 14, 15, 0.658) 0px 15px 12px !important;
+    background-image: url("https://i.pinimg.com/originals/8e/2d/a2/8e2da2374590e01ff03575c680168b82.gif") !important;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.foggy-body{
+    text-align: center;
+    padding: 20px;
+}
+
+.foggy-img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.foggy-heading{
+    color: #F1F4F6 !important;
+    text-shadow: 1px 2px 5px #45515D;
+    font-size: 20px;
+}
+
+.foggy-text{
+    color: #F5F7F9 !important;
+    padding-top: 20px !important;
+    text-align: center !important;
+    text-shadow: 1px 1px 4px rgba(40, 50, 60, 0.8);
+}
+
+.foggy-small{
+    display: block;
+    padding-top: 20px !important;
+    color: #DDE5EC !important;
+    font-size: 20px !important;
+    text-shadow: 1px 2px 5px #45515D;
+}
+
+/* MYSTERY WEATHER */
+
+.mystery-main{
+    background-image:  linear-gradient(  rgba(25, 5, 55, 0.35), rgba(25, 5, 55, 0.45)), url("./assests/images/mystery.background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mystery-card{
+    width: 30rem !important;
+    height: 40rem !important;
+    text-align: center !important;
+    margin: 0 !important;
+    color: white !important;
+    border: 2px solid #D8C6FF !important;
+    border-radius: 20px !important;
+    overflow: hidden;
+    box-shadow: 0 0 25px #B69AFF !important;
+    background-image: linear-gradient( rgba(30, 5, 60, 0.25), rgba(30, 5, 60, 0.4)) , url("./assests/images/mystery.background.png") !important;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+
+}
+.mystery-body{
+    text-align: center;
+    padding: 20px;
+}
+
+.mystery-img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.mystery-heading{
+    color: #E9D5FF !important;
+    text-shadow: 1px 2px 5px #3B1E5A;
+    font-size: 23px !important;
+}
+
+.mystery-text{
+    color: #FFF5FF !important;
+    padding-top: 20px !important;
+    text-align: center !important;
+    text-shadow: 1px 1px 4px #3B1E5A;
+}
+
+.mystery-small{
+    display: block;
+    padding-top: 20px !important;
+    color: #F3E8FF !important;
+    font-size: 18px !important;
+    text-shadow: 0 0 8px #9B5DE5, 1px 2px 5px #2B064E;
+}
