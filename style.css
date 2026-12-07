@@ -386,3 +386,92 @@ color: #FFE0A3 !important;
     font-size: 18px !important;
     text-shadow: 0 0 8px #9B5DE5, 1px 2px 5px #2B064E;
 }
+/* //////////////// */
+
+@media (max-width: 480px){
+
+    .main,
+    .summer-main,
+    .autumn-main,
+    .spring-main,
+    .rainy-main,
+    .foggy-main,
+    .mystery-main{
+        width: 100%;
+        min-height: 100vh;
+        height: auto;
+        padding: 20px 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-sizing: border-box;
+    }
+
+    .card,
+    .summer-card,
+    .autumn-card,
+    .spring-card,
+    .rainy-card,
+    .foggy-card,
+    .mystery-card{
+        width: 100% !important;
+        max-width: 340px;
+        height: auto !important;
+        min-height: 0;
+        margin: 0 auto !important;
+    }
+
+    .card-body,
+    .summer-body,
+    .autumn-body,
+    .spring-body,
+    .rainy-body,
+    .foggy-body,
+    .mystery-body{
+        padding: 15px !important;
+    }
+
+    .card-img,
+    .summer-card-img,
+    .autumn-img,
+    .spring-img,
+    .rainy-img,
+    .foggy-img,
+    .mystery-img{
+        width: 100%;
+        height: 190px;
+        object-fit: cover;
+    }
+
+    .mt-2,
+    .summer-heading,
+    .autumn-heading,
+    .spring-heading,
+    .rainy-heading,
+    .foggy-heading,
+    .mystery-heading{
+        font-size: 18px !important;
+    }
+
+    .card-text,
+    .summer-card-text,
+    .autumn-text,
+    .spring-text,
+    .rainy-text,
+    .foggy-text,
+    .mystery-text{
+        font-size: 14px !important;
+        padding-top: 12px !important;
+    }
+
+    .fg-3,
+    .summer-small,
+    .autumn-small,
+    .spring-small,
+    .rainy-small,
+    .foggy-small,
+    .mystery-small{
+        font-size: 15px !important;
+        padding-top: 10px !important;
+    }
+}
